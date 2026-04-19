@@ -5,8 +5,8 @@
     <link rel="stylesheet" href="emby-restyle.css" />
     <link id="theme-style" rel="stylesheet" />
     <script defer>
-      import("./ApiClient.js").then((clientModule) => {
-        import("./linking.js").then((renderer) => {
+      import("/SSOViews/ApiClient.js").then((clientModule) => {
+        import("/SSOViews/linking.js").then((renderer) => {
           const view = document.querySelector("#sso-config-page");
 
           document.querySelector("#theme-style").href = ApiClient.getUrl(
